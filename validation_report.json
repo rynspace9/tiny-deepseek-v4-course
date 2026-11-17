@@ -1,0 +1,80 @@
+{
+  "platform": "Linux CPU",
+  "torch": "2.15.0+cpu",
+  "execution": "fresh namespace per notebook; Python code cells executed sequentially in-process; figures captured as PNG",
+  "mps_tested": false,
+  "cuda_tested": false,
+  "notebooks": [
+    {
+      "file": "00_start.ipynb",
+      "passed": true,
+      "seconds": 0.06,
+      "code_cells": 4
+    },
+    {
+      "file": "01_tokens.ipynb",
+      "passed": true,
+      "seconds": 0.01,
+      "code_cells": 5
+    },
+    {
+      "file": "02_basics.ipynb",
+      "passed": true,
+      "seconds": 0.01,
+      "code_cells": 4
+    },
+    {
+      "file": "03_local_attention.ipynb",
+      "passed": true,
+      "seconds": 0.08,
+      "code_cells": 5
+    },
+    {
+      "file": "04_compression.ipynb",
+      "passed": true,
+      "seconds": 0.07,
+      "code_cells": 5
+    },
+    {
+      "file": "05_csa_cache.ipynb",
+      "passed": true,
+      "seconds": 0.17,
+      "code_cells": 8
+    },
+    {
+      "file": "06_moe.ipynb",
+      "passed": true,
+      "seconds": 0.08,
+      "code_cells": 5
+    },
+    {
+      "file": "07_mhc.ipynb",
+      "passed": true,
+      "seconds": 0.11,
+      "code_cells": 5
+    },
+    {
+      "file": "08_model_mtp.ipynb",
+      "passed": true,
+      "seconds": 0.69,
+      "code_cells": 12
+    },
+    {
+      "file": "09_training.ipynb",
+      "passed": true,
+      "seconds": 7.73,
+      "code_cells": 16
+    },
+    {
+      "file": "10_muon.ipynb",
+      "passed": true,
+      "seconds": 0.07,
+      "code_cells": 14
+    }
+  ],
+  "additional_checks": {
+    "one_step_resume_max_error": 0.0,
+    "muon_adamw_one_step_finite": true,
+    "muon_matrix_count": 176
+  }
+}
